@@ -1,8 +1,6 @@
-## 你好，我是 freedom 👋
+## 你好，我是 freedom
 
 平时喜欢写代码，闲下来就看看动漫和电影、听听音乐，也玩独立游戏和二游。
-
-### 🏷️ 技术标签
 
 **后端开发**
 
@@ -32,11 +30,7 @@
 [![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/pgvector/pgvector)
 [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)
 
-### 🌱 最近在学
-
 最近主要在学 AI Agent，也在继续补后端相关的知识。
-
-### ☕ 欢迎来打个招呼
 
 想聊开发、分享歌单，或者推荐一部好看的动画、一款好玩的游戏，都欢迎来找我聊聊。也很高兴在这里认识新朋友！
 
