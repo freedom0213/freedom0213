@@ -1,8 +1,10 @@
 ## 你好，我是 freedom 👋
 
-一名普通的 Java 开发者。
+平时喜欢写代码，闲下来就看看动漫和电影、听听音乐，也玩独立游戏和二游。
 
-### 🧭 熟悉的方向
+### 🏷️ 技术标签
+
+**后端开发**
 
 [![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)](https://dev.java)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
@@ -11,13 +13,15 @@
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 
-### 🤖 了解的 AI 应用
+**AI 应用**
 
 [![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat-square)](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)
 [![LangChain4j](https://img.shields.io/badge/LangChain4j-1C3C3C?style=flat-square&logo=langchain&logoColor=white)](https://docs.langchain4j.dev)
-[![LLM](https://img.shields.io/badge/大模型接入与流式输出-673AB7?style=flat-square)](https://en.wikipedia.org/wiki/Large_language_model)
+[![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)](https://docs.langchain.com/oss/python/langchain/overview)
+[![LangGraph](https://img.shields.io/badge/LangGraph-3B5262?style=flat-square&logo=langgraph&logoColor=white)](https://docs.langchain.com/oss/python/langgraph/overview)
+[![大模型接入与流式输出](https://img.shields.io/badge/大模型接入与流式输出-673AB7?style=flat-square)](https://en.wikipedia.org/wiki/Large_language_model)
 
-### 🐧 环境
+**工具与环境**
 
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org)
@@ -28,16 +32,12 @@
 [![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://github.com/pgvector/pgvector)
 [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com)
 
-### 🔭 正在做的事
+### 🌱 最近在学
 
-- 一个可本地一键启动的在线教育平台（Java 微服务）
-- 一款碰一碰加密通讯应用（FastAPI + React Native）
-- 一个校园闲置交易平台（Spring Cloud 微服务）
+最近主要在学 AI Agent，也在继续补后端相关的知识。
 
-### 🌱 学习中
+### ☕ 欢迎来打个招呼
 
-往更广的地方走，持续深入 AI 方向：检索与重排、Agent、模型工程化……
+想聊开发、分享歌单，或者推荐一部好看的动画、一款好玩的游戏，都欢迎来找我聊聊。也很高兴在这里认识新朋友！
 
-### 📫 联系我
-
-- 邮箱：926049197@qq.com
+邮箱 926049197@qq.com
